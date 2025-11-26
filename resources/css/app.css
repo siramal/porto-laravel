@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import './about.css';
+/* toogle */
+* {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}
+ /* about page styles */
+.glass-card {
+    @apply bg-white/60 backdrop-blur-xl shadow-xl rounded-3xl border border-white/40;
+}
+
+.section-title {
+    @apply text-3xl font-bold text-gray-800;
+}
+
+.info-card {
+    @apply p-4 rounded-2xl bg-gray-50 border shadow-sm;
+}
+
+.info-title {
+    @apply text-sm text-gray-500;
+}
+
+.info-value {
+    @apply text-lg font-semibold;
+}
+
+.project-card {
+    @apply p-5 rounded-2xl bg-gray-50 hover:bg-gray-100 shadow transition cursor-pointer;
+}
+
+.stack-card {
+    @apply flex flex-col items-center text-center p-6 bg-white/50 backdrop-blur-lg
+           rounded-2xl shadow-md border border-white/40 hover:-translate-y-2 
+           transition duration-300 cursor-pointer;
+}
+
+.exp-card {
+    @apply bg-gray-50 p-6 rounded-3xl shadow-md border;
+}
+
+.cert-img {
+    @apply rounded-2xl shadow-lg hover:shadow-xl transition;
+}
+.social-links {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.social-links h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1f2937; /* dark slate */
+}
+
+.social-links .icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links .icons a {
+    font-size: 28px;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+/* COLORS */
+.github { background: #24292e; }       /* black */
+.instagram { 
+    background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+.linkedin { background: #0A66C2; }
+.email { background: #EA4335; }
+
+/* Hover Effect */
+.social-links .icons a:hover {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 10px 18px rgba(0,0,0,0.25);
+}
+
+/* Fix dark mode text visibility */
+.dark .text-gray-600,
+.dark .text-gray-700,
+.dark .text-gray-500 {
+    color: #d1d5db !important; /* text-gray-300 */
+}
+
+.dark .glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .info-card,
+.dark .project-card,
+.dark .exp-card,
+.dark .stack-card {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.dark h1, 
+.dark h2, 
+.dark h3, 
+.dark p, 
+.dark li {
+    color: #e5e7eb; /* text-gray-200 */
+}
